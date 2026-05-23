@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data & Checkpoints
+data/
+checkpoints/
+results/
+models/
+*.csv
+*.nii.gz
+*.dcm
+*.npy
+
+# BiomedCLIP weights (large binary files, download separately)
+BiomedCLIP/microsoft/checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+wandb/
