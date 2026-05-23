@@ -1,4 +1,4 @@
-# Interpretable Medical Image Diagnosis via VLM-based Concept Alignment and Graph Reasoning
+# Interpretable Medical Image Diagnosis via VLM-based Concept Alignment and Graph Reasoning [MICCAI2026 Early Accept]
 
 Official implementation of **ConceptAlignE-G**, an interpretable diagnostic framework that integrates vision-language model (VLM) based concept alignment with graph reasoning for medical image classification.
 
